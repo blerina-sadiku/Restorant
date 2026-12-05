@@ -1,0 +1,171 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f3eb;
+    color: #4b3528;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #efe2d0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background-color: #5b4030;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e5c28b;
+}
+
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+section h2 {
+    color: #76533c;
+}
+
+main a {
+    color: #76533c;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #5b4030;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+    
+section img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    section img {
+        height: 200px;
+    }
+}
+
+let fotografite = [
+    "ushqimi.jpg",
+    "images/pasta.jpg",
+    "images/pica.jpg"
+];
+
+let numriFotos = 0;
+
+function shfaqFoton() {
+    document.getElementById("fotoSlider").src = fotografite[numriFotos];
+}
+
+function fotoPas() {
+    numriFotos++;
+
+    if (numriFotos >= fotografite.length) {
+        numriFotos = 0;
+    }
+
+    shfaqFoton();
+}
+
+function fotoPara() {
+    numriFotos--;
+
+    if (numriFotos < 0) {
+        numriFotos = fotografite.length - 1;
+    }
+
+    shfaqFoton();
+}
+
+.slider {
+    width: 85%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.slider img {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.slider-buttons {
+    margin-top: 15px;
+}
+
+.slider-buttons button {
+    background-color: #5b4030;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.slider-buttons button:hover {
+    background-color: #76533c;
+}
