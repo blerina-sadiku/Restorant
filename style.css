@@ -137,3 +137,66 @@ section img {
 .slider-buttons button:hover {
     background-color: #76533c;
 }
+.menu-intro p {
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.menu-category h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #efe2d0;
+}
+
+.menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #efe2d0;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+}
+
+.menu-name {
+    margin: 0;
+    color: #76533c;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.menu-price {
+    color: #5b4030;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.menu-desc {
+    margin: 8px 0 0;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .menu-item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .menu-name {
+        font-size: 17px;
+    }
+}
